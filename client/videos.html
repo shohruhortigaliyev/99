@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video Lessons • Attestatsiya Plus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/client/assets/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+  <body data-page="videos">
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-badge">🎥</div>
+          <span>Attestatsiya Plus</span>
+        </div>
+        <nav class="nav-list">
+          <a class="nav-link" href="/client/dashboard.html"
+            ><i class="bi bi-house-door"></i> Dashboard</a
+          >
+          <a class="nav-link" href="/client/tests.html"
+            ><i class="bi bi-pencil-square"></i> Tests</a
+          >
+          <a class="nav-link" href="/client/categories.html"
+            ><i class="bi bi-grid"></i> Categories</a
+          >
+          <a class="nav-link active" href="/client/videos.html"
+            ><i class="bi bi-play-circle"></i> Video Lessons</a
+          >
+          <a class="nav-link" href="/client/profile.html"
+            ><i class="bi bi-person"></i> Profile</a
+          >
+          <a class="nav-link" href="/client/leaderboard.html"
+            ><i class="bi bi-trophy"></i> Leaderboard</a
+          >
+          <a class="nav-link" href="/client/results.html"
+            ><i class="bi bi-bar-chart"></i> Results</a
+          >
+        </nav>
+      </aside>
+      <main class="main-content">
+        <header class="topbar">
+          <div>
+            <div class="small">Watch and learn</div>
+            <h2 style="margin: 4px 0 0">Video library</h2>
+          </div>
+          <div class="topbar-actions">
+            <button class="ghost-btn" data-theme-toggle>🌙</button>
+            <button class="primary-btn logout-btn">Logout</button>
+          </div>
+        </header>
+        <section class="card" data-aos="fade-up">
+          <h3>Resources</h3>
+          <div id="videos-list" class="grid-2" style="margin-top: 14px"></div>
+        </section>
+      </main>
+    </div>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="/client/assets/js/app.js"></script>
+  </body>
+</html>

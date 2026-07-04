@@ -1,0 +1,24 @@
+{
+  "name": "attestatsiya-plus",
+  "version": "1.0.0",
+  "description": "Premium certification prep platform for students",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^2.1.0",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.3",
+    "dotenv": "^16.4.1",
+    "express": "^4.19.0",
+    "express-rate-limit": "^7.0.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.2",
+    "multer": "^1.4.1",
+    "socket.io": "^4.1.0"
+  }
+}

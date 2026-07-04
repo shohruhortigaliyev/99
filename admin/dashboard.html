@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard • Attestatsiya Plus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/client/assets/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+  <body data-page="admin-dashboard">
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-badge">🛡️</div>
+          <span>Attestatsiya Plus</span>
+        </div>
+        <nav class="nav-list">
+          <a class="nav-link active" href="/admin/dashboard.html"
+            ><i class="bi bi-speedometer2"></i> Dashboard</a
+          >
+          <a class="nav-link" href="/admin/users.html"
+            ><i class="bi bi-people"></i> Users</a
+          >
+          <a class="nav-link" href="/admin/tests.html"
+            ><i class="bi bi-pencil-square"></i> Tests</a
+          >
+          <a class="nav-link" href="/admin/categories.html"
+            ><i class="bi bi-grid"></i> Categories</a
+          >
+          <a class="nav-link" href="/admin/results.html"
+            ><i class="bi bi-bar-chart"></i> Results</a
+          >
+          <a class="nav-link" href="/admin/videos.html"
+            ><i class="bi bi-play-circle"></i> Videos</a
+          >
+        </nav>
+      </aside>
+      <main class="main-content">
+        <header class="topbar">
+          <div>
+            <div class="small">Administrator panel</div>
+            <h2 style="margin: 4px 0 0">Admin control center</h2>
+          </div>
+          <div class="topbar-actions">
+            <button class="ghost-btn" data-theme-toggle>🌙</button>
+            <button class="primary-btn logout-btn">Logout</button>
+          </div>
+        </header>
+        <section class="stats-grid" data-aos="fade-up">
+          <div class="stat-card">
+            <div class="label">Users</div>
+            <div class="value" id="stats-users">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="label">Tests</div>
+            <div class="value" id="stats-tests">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="label">Videos</div>
+            <div class="value" id="stats-videos">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="label">Finished tests</div>
+            <div class="value" id="stats-results">0</div>
+          </div>
+        </section>
+        <section class="grid-2">
+          <div class="card" data-aos="fade-up">
+            <h3>Performance overview</h3>
+            <div class="list">
+              <div class="list-item">
+                <strong>Average score</strong><span id="stats-average">0%</span>
+              </div>
+              <div class="list-item">
+                <strong>Pass rate</strong><span id="stats-pass-rate">0%</span>
+              </div>
+            </div>
+          </div>
+          <div class="card" data-aos="fade-up">
+            <h3>Realtime notifications</h3>
+            <div class="list">
+              <div class="list-item">
+                <span>🎉 New test available</span
+                ><span class="badge success">Live</span>
+              </div>
+              <div class="list-item">
+                <span>🏆 New leaderboard entry</span
+                ><span class="badge warning">Live</span>
+              </div>
+              <div class="list-item">
+                <span>⚠ Time running out</span
+                ><span class="badge danger">Live</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="/client/assets/js/app.js"></script>
+  </body>
+</html>

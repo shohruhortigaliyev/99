@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practice test • Attestatsiya Plus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/client/assets/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+  <body data-page="test-player">
+    <div class="main-content" style="max-width: 980px; margin: 0 auto">
+      <header class="topbar">
+        <div>
+          <div class="small">Practice mode</div>
+          <h2 style="margin: 4px 0 0" id="test-title">Loading test…</h2>
+        </div>
+        <div class="topbar-actions">
+          <button class="ghost-btn" data-theme-toggle>🌙</button>
+          <button class="primary-btn logout-btn">Logout</button>
+        </div>
+      </header>
+      <section class="quiz-shell">
+        <div class="card">
+          <div class="progress-bar"><span style="width: 20%"></span></div>
+          <div class="small" style="margin-top: 10px">Question 1 of 1</div>
+        </div>
+        <div id="quiz-container"></div>
+      </section>
+    </div>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="/client/assets/js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile • Attestatsiya Plus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/client/assets/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+  <body data-page="profile">
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-badge">👤</div>
+          <span>Attestatsiya Plus</span>
+        </div>
+        <nav class="nav-list">
+          <a class="nav-link" href="/client/dashboard.html"
+            ><i class="bi bi-house-door"></i> Dashboard</a
+          >
+          <a class="nav-link" href="/client/tests.html"
+            ><i class="bi bi-pencil-square"></i> Tests</a
+          >
+          <a class="nav-link" href="/client/categories.html"
+            ><i class="bi bi-grid"></i> Categories</a
+          >
+          <a class="nav-link" href="/client/videos.html"
+            ><i class="bi bi-play-circle"></i> Video Lessons</a
+          >
+          <a class="nav-link active" href="/client/profile.html"
+            ><i class="bi bi-person"></i> Profile</a
+          >
+          <a class="nav-link" href="/client/leaderboard.html"
+            ><i class="bi bi-trophy"></i> Leaderboard</a
+          >
+          <a class="nav-link" href="/client/results.html"
+            ><i class="bi bi-bar-chart"></i> Results</a
+          >
+        </nav>
+      </aside>
+      <main class="main-content">
+        <header class="topbar">
+          <div>
+            <div class="small">Account</div>
+            <h2 style="margin: 4px 0 0">Profile settings</h2>
+          </div>
+          <div class="topbar-actions">
+            <button class="ghost-btn" data-theme-toggle>🌙</button>
+            <button class="primary-btn logout-btn">Logout</button>
+          </div>
+        </header>
+        <section class="grid-2">
+          <div class="card" data-aos="fade-up">
+            <h3>Personal information</h3>
+            <form id="profile-form" class="form-grid" style="margin-top: 12px">
+              <div class="input-group">
+                <label>Name</label><input id="profile-name" />
+              </div>
+              <div class="input-group">
+                <label>Email</label><input id="profile-email" />
+              </div>
+              <div class="input-group">
+                <label>Username</label><input id="profile-username" />
+              </div>
+              <div class="input-group">
+                <label>Current password</label
+                ><input id="current-password" type="password" />
+              </div>
+              <div class="input-group">
+                <label>New password</label
+                ><input id="new-password" type="password" />
+              </div>
+              <button class="primary-btn" type="submit">Save password</button>
+            </form>
+          </div>
+          <div class="card" data-aos="fade-up">
+            <h3>Security</h3>
+            <p class="small">
+              Your account is protected with JWT authentication and password
+              hashing on the backend.
+            </p>
+            <div class="list">
+              <div class="list-item">
+                <strong>Certificates</strong><span>3 available</span>
+              </div>
+              <div class="list-item">
+                <strong>Completed tests</strong><span>12</span>
+              </div>
+              <div class="list-item">
+                <strong>Rank</strong><span>Gold</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="/client/assets/js/app.js"></script>
+  </body>
+</html>
